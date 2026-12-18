@@ -28,9 +28,10 @@ Among my own projects, my favorite one is the [Red Dead Online Discord Bot](http
 ### Recent activity
 
 <!--RECENT_ACTIVITY:start-->
+- ⭐ Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)<br>
 - ⭐ Starred [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 17th, 2026, 5:13:57 AM
+Last Updated: Friday, December 18th, 2026, 4:40:45 AM
 <!--RECENT_ACTIVITY:last_update_end-->
